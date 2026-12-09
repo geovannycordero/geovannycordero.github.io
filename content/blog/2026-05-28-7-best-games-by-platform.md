@@ -22,7 +22,7 @@ author: 'Geovanny Cordero Valverde'
 
 **11 platforms · 77 legendary titles · ranked by critic + community consensus**
 
-Era covered: 1983 – 2022
+Era covered: 1983 – 2021
 
 This list focuses on the games that defined their platforms, aged the best, and are worth playing today — especially relevant for retro handheld emulation.
 
@@ -184,7 +184,7 @@ This list focuses on the games that defined their platforms, aged the best, and 
    Hideo Kojima's cinematic benchmark — the moment "games as cinema" became mainstream.
 
 2. **Final Fantasy VII** (1997) — *JRPG* — Squaresoft
-   Made JRPGs a Western mainstream genre. Over 15.1M lifetime copies sold.
+   Made JRPGs a Western mainstream genre. ~10M sold on PS1; 15.1M+ across all versions.
 
 3. **Resident Evil 2** (1998) — *Survival Horror* — Capcom
    Two interlocking scenarios — the high-water mark of classic Resident Evil design.
@@ -246,7 +246,7 @@ This list focuses on the games that defined their platforms, aged the best, and 
    Retranslated cutscene-expanded version of the FFT classic — the definitive edition.
 
 6. **Patapon** (2008) — *Rhythm / Strategy* — Pyramid / SCE
-   Pa-Pa-Pa-Pata-Pon — won 2008 PSP Game of the Year on Metacritic.
+   Pa-Pa-Pa-Pata-Pon — named IGN's Best PSP Game of 2008.
 
 7. **GTA: Liberty City Stories** (2005) — *Open World* — Rockstar Leeds
    Full Liberty City prequel on a UMD — over 8 million copies sold.
@@ -267,13 +267,13 @@ This list focuses on the games that defined their platforms, aged the best, and 
 4. **PICOHOT** (2020) — *FPS* — SUPERHOT Team members
    Official 8-bit Superhot homage — proved time-bending 3D is achievable on Pico-8.
 
-5. **POOM** (2021) — *FPS* — freds72
+5. **POOM** (2020) — *FPS* — freds72
    Faithful Doom demake — 10K+ downloads. Its SDK became reference for Pico-8 3D devs.
 
 6. **Dank Tomb** (2017) — *Puzzle-Adventure* — Jakub Wasilewski
    Per-pixel dynamic lighting in a Pico-8 cart — lighting-engine articles still referenced today.
 
-7. **Porklike** (2022) — *Roguelike* — Krystman / Lazy Devs
+7. **Porklike** (2020) — *Roguelike* — Krystman / Lazy Devs
    Grew from a popular tutorial series; later ported to Game Boy — a testament to its clarity.
 
 ---
@@ -287,7 +287,7 @@ This list focuses on the games that defined their platforms, aged the best, and 
    Yuzo Koshiro's score and refined four-character combat — benchmark side-scrolling brawler.
 
 3. **Phantasy Star IV** (1993) — *JRPG* — Sega
-   Complex ranked it the #1 Genesis game. A culmination of the entire Phantasy Star saga.
+   Widely ranked the greatest Genesis RPG. A culmination of the entire Phantasy Star saga.
 
 4. **Gunstar Heroes** (1993) — *Run-and-Gun* — Treasure
    Treasure's debut — weapon-fusion and screen-filling bosses pushed the MD to its limit.
@@ -303,4 +303,134 @@ This list focuses on the games that defined their platforms, aged the best, and 
 
 ---
 
-*Rankings based on Metacritic, IGN, GamesRadar & community consensus. Era covered: 1983 – 2022.*
+*Rankings based on Metacritic, IGN, GamesRadar & community consensus. Era covered: 1983 – 2021.*
+
+---
+
+## References
+
+Sources checked in December 2026. Wikipedia articles are linked for each game's release year, developer, design history and reception. Specific claims (sales, review scores, awards, rankings) also link the source that supports them.
+
+### Rankings, scores & sales data
+
+- [Metacritic — The Legend of Zelda: Ocarina of Time (99)](https://www.metacritic.com/game/the-legend-of-zelda-ocarina-of-time/)
+- [Metacritic — Metroid Prime (97)](https://www.metacritic.com/game/metroid-prime/)
+- [Metacritic — Patapon](https://www.metacritic.com/game/patapon/)
+- [Zelda Dungeon — IGN's Top 100 SNES Games: A Link to the Past Tops List](https://www.zeldadungeon.net/igns-top-100-snes-games-a-link-to-the-past-tops-list/)
+- [Wikipedia — List of best-selling PlayStation video games](https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_video_games) (Gran Turismo 10.85M; Final Fantasy VII ~10M on PS1)
+- [Wikipedia — List of best-selling GameCube video games](https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games) (Super Smash Bros. Melee 7.41M)
+- [Wikipedia — List of best-selling Game Boy video games](https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_video_games) (Tetris ~35M; Pokémon Red/Green/Blue)
+- [Wikipedia — List of best-selling Sega Genesis games](https://en.wikipedia.org/wiki/List_of_best-selling_Sega_Genesis_games) (Sonic 2 second only to Sonic 1)
+- [VGChartz — Pokémon Series Has Sold Over 515 Million Units](https://www.vgchartz.com/article/467940/pokemon-series-has-sold-over-515-million-units/) (Red/Green/Blue 31.38M)
+- [iGrandTheftAuto — LCS Sells Over 8 Million](https://www.igrandtheftauto.com/gtalcs/news/lcs-sells-over-8-million) (Take-Two figure, March 2008, PSP + PS2)
+- [GameFAQs — The Top 10 Greatest RPGs for the Sega Genesis](https://gamefaqs.gamespot.com/top10/26-the-top-10-greatest-rpgs-for-the-sega-genesis) (Phantasy Star IV at #1)
+
+### Nintendo Entertainment System
+
+- [Super Mario Bros. 3](https://en.wikipedia.org/wiki/Super_Mario_Bros._3)
+- [The Legend of Zelda](https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game))
+- [Super Mario Bros.](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
+- [Mega Man 2](https://en.wikipedia.org/wiki/Mega_Man_2)
+- [Metroid](https://en.wikipedia.org/wiki/Metroid_(video_game))
+- [Castlevania III: Dracula's Curse](https://en.wikipedia.org/wiki/Castlevania_III:_Dracula%27s_Curse)
+- [Mike Tyson's Punch-Out!!](https://en.wikipedia.org/wiki/Punch-Out!!_(NES))
+
+### Super Nintendo Entertainment System
+
+- [The Legend of Zelda: A Link to the Past](https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past)
+- [Super Mario World](https://en.wikipedia.org/wiki/Super_Mario_World)
+- [Super Metroid](https://en.wikipedia.org/wiki/Super_Metroid)
+- [Chrono Trigger](https://en.wikipedia.org/wiki/Chrono_Trigger)
+- [Final Fantasy VI](https://en.wikipedia.org/wiki/Final_Fantasy_VI)
+- [Super Mario Kart](https://en.wikipedia.org/wiki/Super_Mario_Kart)
+- [Donkey Kong Country 2: Diddy's Kong Quest](https://en.wikipedia.org/wiki/Donkey_Kong_Country_2:_Diddy%27s_Kong_Quest)
+
+### Game Boy
+
+- [Tetris (Game Boy)](https://en.wikipedia.org/wiki/Tetris_(Game_Boy_video_game))
+- [The Legend of Zelda: Link's Awakening](https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Link%27s_Awakening)
+- [Pokémon Red, Blue, and Yellow](https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red,_Blue,_and_Yellow)
+- [Super Mario Land 2: 6 Golden Coins](https://en.wikipedia.org/wiki/Super_Mario_Land_2:_6_Golden_Coins)
+- [Metroid II: Return of Samus](https://en.wikipedia.org/wiki/Metroid_II:_Return_of_Samus)
+- [Kirby's Dream Land](https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land)
+- [Donkey Kong (1994)](https://en.wikipedia.org/wiki/Donkey_Kong_(1994_video_game))
+
+### Nintendo 64
+
+- [The Legend of Zelda: Ocarina of Time](https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time)
+- [Super Mario 64](https://en.wikipedia.org/wiki/Super_Mario_64)
+- [GoldenEye 007](https://en.wikipedia.org/wiki/GoldenEye_007_(1997_video_game))
+- [Super Smash Bros.](https://en.wikipedia.org/wiki/Super_Smash_Bros._(video_game))
+- [The Legend of Zelda: Majora's Mask](https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Majora%27s_Mask)
+- [Banjo-Kazooie](https://en.wikipedia.org/wiki/Banjo-Kazooie_(video_game))
+- [Mario Kart 64](https://en.wikipedia.org/wiki/Mario_Kart_64)
+
+### Game Boy Advance
+
+- [The Legend of Zelda: The Minish Cap](https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_The_Minish_Cap)
+- [Metroid Fusion](https://en.wikipedia.org/wiki/Metroid_Fusion)
+- [Metroid: Zero Mission](https://en.wikipedia.org/wiki/Metroid:_Zero_Mission)
+- [Mother 3](https://en.wikipedia.org/wiki/Mother_3)
+- [Advance Wars](https://en.wikipedia.org/wiki/Advance_Wars)
+- [Fire Emblem: The Blazing Blade](https://en.wikipedia.org/wiki/Fire_Emblem:_The_Blazing_Blade)
+- [Mario & Luigi: Superstar Saga](https://en.wikipedia.org/wiki/Mario_%26_Luigi:_Superstar_Saga)
+
+### Nintendo GameCube
+
+- [Metroid Prime](https://en.wikipedia.org/wiki/Metroid_Prime)
+- [Resident Evil 4](https://en.wikipedia.org/wiki/Resident_Evil_4)
+- [The Legend of Zelda: The Wind Waker](https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_The_Wind_Waker)
+- [Super Smash Bros. Melee](https://en.wikipedia.org/wiki/Super_Smash_Bros._Melee)
+- [Super Mario Sunshine](https://en.wikipedia.org/wiki/Super_Mario_Sunshine)
+- [Metroid Prime 2: Echoes](https://en.wikipedia.org/wiki/Metroid_Prime_2:_Echoes)
+- [Paper Mario: The Thousand-Year Door](https://en.wikipedia.org/wiki/Paper_Mario:_The_Thousand-Year_Door)
+
+### PlayStation
+
+- [Metal Gear Solid](https://en.wikipedia.org/wiki/Metal_Gear_Solid_(1998_video_game))
+- [Final Fantasy VII](https://en.wikipedia.org/wiki/Final_Fantasy_VII)
+- [Resident Evil 2](https://en.wikipedia.org/wiki/Resident_Evil_2)
+- [Castlevania: Symphony of the Night](https://en.wikipedia.org/wiki/Castlevania:_Symphony_of_the_Night)
+- [Tekken 3](https://en.wikipedia.org/wiki/Tekken_3)
+- [Gran Turismo](https://en.wikipedia.org/wiki/Gran_Turismo_(1997_video_game))
+- [Crash Bandicoot: Warped](https://en.wikipedia.org/wiki/Crash_Bandicoot:_Warped)
+
+### PlayStation 2
+
+- [Shadow of the Colossus](https://en.wikipedia.org/wiki/Shadow_of_the_Colossus)
+- [Metal Gear Solid 3: Snake Eater](https://en.wikipedia.org/wiki/Metal_Gear_Solid_3:_Snake_Eater)
+- [Grand Theft Auto: San Andreas](https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas)
+- [Silent Hill 2](https://en.wikipedia.org/wiki/Silent_Hill_2) and its [2024 remake](https://en.wikipedia.org/wiki/Silent_Hill_2_(2024_video_game))
+- [God of War (2005)](https://en.wikipedia.org/wiki/God_of_War_(2005_video_game))
+- [Final Fantasy X](https://en.wikipedia.org/wiki/Final_Fantasy_X)
+- [Ōkami](https://en.wikipedia.org/wiki/%C5%8Ckami)
+
+### PlayStation Portable
+
+- [God of War: Ghost of Sparta](https://en.wikipedia.org/wiki/God_of_War:_Ghost_of_Sparta)
+- [Metal Gear Solid: Peace Walker](https://en.wikipedia.org/wiki/Metal_Gear_Solid:_Peace_Walker)
+- [Crisis Core: Final Fantasy VII](https://en.wikipedia.org/wiki/Crisis_Core:_Final_Fantasy_VII)
+- [Persona 3 Portable](https://en.wikipedia.org/wiki/Persona_3_Portable)
+- [Final Fantasy Tactics: The War of the Lions](https://en.wikipedia.org/wiki/Final_Fantasy_Tactics:_The_War_of_the_Lions)
+- [Patapon](https://en.wikipedia.org/wiki/Patapon) (IGN Best PSP Game of 2008)
+- [Grand Theft Auto: Liberty City Stories](https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Liberty_City_Stories)
+
+### Pico-8
+
+- [Celeste Classic — Lexaloffle BBS](https://www.lexaloffle.com/bbs/?tid=2145) and [Celeste (Wikipedia)](https://en.wikipedia.org/wiki/Celeste_(video_game)) (four-day game jam origin, 2018 full game)
+- [Celeste Classic 2 — itch.io](https://maddymakesgamesinc.itch.io/celeste-classic-2) and [PC Gamer coverage](https://www.pcgamer.com/celeste-classic-2-lanis-trek-is-a-free-sequel-to-the-original-pico-8-platformer/) (three-day build, grappling hook)
+- [Just One Boss — itch.io](https://bridgs.itch.io/just-one-boss) (released Feb 2018; cart uses nearly all of its space)
+- [PICOHOT — Lexaloffle BBS](https://www.lexaloffle.com/bbs/?tid=37236) and [Liliputing coverage](https://liliputing.com/2020/04/picohot-is-a-free-8-bit-version-of-the-popular-pc-game-superhot.html)
+- [POOM — itch.io](https://freds72.itch.io/poom) and [Doom Wiki](https://doomwiki.org/wiki/Poom)
+- [Dank Tomb — itch.io](https://krajzeg.itch.io/dank-tomb) and [PICO-8 lighting, part 1 (Hackernoon)](https://hackernoon.com/pico-8-lighting-part-1-thin-dark-line-8ea15d21fed7)
+- [Porklike — itch.io](https://krystman.itch.io/porklike) and [Porklike GB port (GitHub)](https://github.com/binji/porklike.gb)
+
+### Sega Mega Drive
+
+- [Sonic the Hedgehog 2](https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2)
+- [Streets of Rage 2](https://en.wikipedia.org/wiki/Streets_of_Rage_2)
+- [Phantasy Star IV: The End of the Millennium](https://en.wikipedia.org/wiki/Phantasy_Star_IV:_The_End_of_the_Millennium)
+- [Gunstar Heroes](https://en.wikipedia.org/wiki/Gunstar_Heroes)
+- [Sonic 3 & Knuckles](https://en.wikipedia.org/wiki/Sonic_3_%26_Knuckles)
+- [Shinobi III: Return of the Ninja Master](https://en.wikipedia.org/wiki/Shinobi_III:_Return_of_the_Ninja_Master)
+- [Castlevania: Bloodlines](https://en.wikipedia.org/wiki/Castlevania:_Bloodlines)
