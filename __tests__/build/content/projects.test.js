@@ -89,9 +89,29 @@ describe('getCaseStudies / getSideProjects', () => {
     expect(project).toMatchObject({
       category: 'Personal',
       featured: false,
-      projectUrl: 'https://dia-balance-production.up.railway.app/',
+      projectUrl: 'https://dia-balance.app/',
       githubUrl: 'https://github.com/geovannycordero/dia-balance',
     });
+  });
+
+  it('dia-balance description says it is free and how to get access', () => {
+    const project = getAllProjects().find(p => p.id === 'dia-balance');
+    expect(project.description).toMatch(/free, with access by request/i);
+  });
+
+  it('dia-balance longDescription matches the current access model and features', () => {
+    const { longDescription } = getAllProjects().find(p => p.id === 'dia-balance');
+    expect(longDescription).not.toMatch(/invite-only|S3-backed/i);
+    expect(longDescription).toMatch(/request access/i);
+    expect(longDescription).toMatch(/blood pressure/i);
+    expect(longDescription).toMatch(/PDF or CSV/);
+    expect(longDescription).toMatch(/Cloudflare R2/);
+  });
+
+  it('dia-balance outcome makes no clinical claim', () => {
+    const { outcome } = getAllProjects().find(p => p.id === 'dia-balance');
+    expect(outcome).not.toMatch(/clinical/i);
+    expect(outcome).toMatch(/for doctor visits/);
   });
 
   it('barbershop-studio-website reflects the multi-tenant SaaS billing launch', () => {
