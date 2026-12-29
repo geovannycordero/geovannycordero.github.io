@@ -176,8 +176,8 @@
   {
     "id": "dia-balance",
     "title": "Dia Balance",
-    "description": "Mobile-first diabetes management app for logging glucose, insulin, meals, exercise and sleep, with trend analytics",
-    "longDescription": "A mobile-first diabetes management web app. Users log blood glucose (with fasting/pre-meal/post-meal context), insulin, medication, food, exercise, sleep, symptoms, weight and hydration from a quick-add action logger, with an offline queue that syncs when the connection returns. An analytics view charts glucose trends, insulin-vs-glucose correlations, exercise impact and sleep quality over custom date ranges, and exports filtered data as PDF reports. Invite-only access via passwordless email OTP (NextAuth + Resend), built on Next.js App Router, PostgreSQL and Prisma, with S3-backed file storage.",
+    "description": "Mobile-first diabetes management app for logging glucose, insulin, meals, exercise and sleep, with trend analytics. Free, with access by request.",
+    "longDescription": "A mobile-first diabetes management web app. Users log blood glucose (with fasting/pre-meal/post-meal context), insulin, medication, food (with carbs and an optional photo), exercise, sleep, symptoms, weight, hydration and blood pressure from a quick-add action logger, with an offline queue that syncs when the connection returns. An analytics view charts glucose trends, insulin-vs-glucose correlations, exercise impact and sleep quality over custom date ranges, and exports filtered data as PDF or CSV. Free to use: anyone can request access, and an admin approves each account. Sign-in uses passwordless email codes (NextAuth + Resend). Built on Next.js App Router, PostgreSQL and Prisma, with food photos stored in Cloudflare R2.",
     "image": "/images/projects/dia-balance.webp",
     "imageHeight": 500,
     "imageAlt": "Dia Balance analytics screen with time in range, average glucose and a daily glucose profile chart",
@@ -191,13 +191,13 @@
       "Jest",
       "Playwright"
     ],
-    "projectUrl": "https://dia-balance-production.up.railway.app/",
+    "projectUrl": "https://dia-balance.app/",
     "githubUrl": "https://github.com/geovannycordero/dia-balance",
     "category": "Personal",
     "featured": false,
     "completedDate": "2026-09",
     "caseStudy": true,
-    "outcome": "Replaced scattered notes and spreadsheets with one daily logger and clinical-style glucose analytics (time in range, GMI, variability, AGP) that export straight to a PDF for doctor visits."
+    "outcome": "Replaced scattered notes and spreadsheets with one daily logger and glucose analytics (time in range, GMI, variability, AGP) that export straight to a PDF for doctor visits."
   },
   {
     "id": "charts-example",

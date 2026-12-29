@@ -7,8 +7,11 @@ function row(project) {
   const outcome = project.outcome
     ? `<p class="mb-3 text-sm font-medium text-accent-brand">${escapeHtml(project.outcome)}</p>`
     : '';
-  const link = project.projectUrl
+  const liveLink = project.projectUrl
     ? `<a href="${project.projectUrl}" target="_blank" rel="noopener noreferrer" aria-label="View live site: ${escapeHtml(project.title)}" class="text-sm text-accent-brand underline decoration-accent-brand underline-offset-4">View live site &rarr;</a>`
+    : '';
+  const githubLink = project.githubUrl
+    ? `<a href="${project.githubUrl}" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub: ${escapeHtml(project.title)}" class="text-sm text-accent-brand underline decoration-accent-brand underline-offset-4">View on GitHub &rarr;</a>`
     : '';
 
   return html`
@@ -23,7 +26,10 @@ function row(project) {
       <div>
         <p class="mb-3 text-ink-muted">${escapeHtml(project.description)}</p>
         ${outcome}
-        ${link}
+        <div class="flex flex-wrap gap-x-6 gap-y-2">
+          ${liveLink}
+          ${githubLink}
+        </div>
       </div>
     </div>
   `;
