@@ -17,7 +17,7 @@ const PERSON_LD_JSON = JSON.stringify({
   jobTitle: 'Full-Stack Software Engineer',
   description: DEFAULT_DESCRIPTION,
   url: SITE_URL,
-  email: 'geovanny@pm.me',
+  email: 'personal@geovannycordero.com',
   address: {
     '@type': 'PostalAddress',
     addressLocality: 'San José',

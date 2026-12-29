@@ -27,7 +27,7 @@ describe('renderFooter', () => {
 
   it('does not duplicate the social links already in Contact', () => {
     const body = mount();
-    expect(queryByText(body, /geovanny@pm\.me/i)).toBeNull();
+    expect(queryByText(body, /personal@geovannycordero\.com/i)).toBeNull();
     expect(queryByText(body, 'Quick Links')).toBeNull();
     expect(queryByText(body, 'Services')).toBeNull();
   });

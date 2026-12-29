@@ -75,7 +75,7 @@ I'm always interested in connecting with fellow developers, tech enthusiasts, an
 You can find me on:
 
 - **LinkedIn**: [linkedin.com/in/geovannycordero](https://linkedin.com/in/geovannycordero)
-- **Email**: [geovanny@pm.me](mailto:geovanny@pm.me)
+- **Email**: [personal@geovannycordero.com](mailto:personal@geovannycordero.com)
 
 Feel free to reach out if you have questions about any of my posts, want to discuss technology topics, or are interested in collaboration opportunities.
 

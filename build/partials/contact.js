@@ -1,7 +1,7 @@
 const { html, escapeHtml } = require('../render');
 
 const CONTACT_LINKS = [
-  { href: 'mailto:geovanny@pm.me', label: 'geovanny@pm.me', external: false },
+  { href: 'mailto:personal@geovannycordero.com', label: 'personal@geovannycordero.com', external: false },
   { href: 'https://linkedin.com/in/geovannycordero', label: 'LinkedIn', external: true },
   { href: 'https://github.com/geovannycordero', label: 'GitHub', external: true },
   { href: 'https://www.upwork.com/freelancers/~013cc6068c4bfca093', label: 'Upwork', external: true },

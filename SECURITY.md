@@ -16,7 +16,7 @@ Report it privately through one of these channels:
 
 1. **Preferred:** GitHub private vulnerability reporting —
    [open a private report](https://github.com/geovannycordero/geovannycordero.github.io/security/advisories/new).
-2. **Fallback:** email [geovanny@pm.me](mailto:geovanny@pm.me) with a subject
+2. **Fallback:** email [personal@geovannycordero.com](mailto:personal@geovannycordero.com) with a subject
    starting with `[SECURITY]`.
 
 Please include as much of the following as you can:
