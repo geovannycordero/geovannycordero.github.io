@@ -3,7 +3,7 @@ const { icon, customIcon } = require('../icons');
 const { renderTerminalCard } = require('./terminal-card');
 
 const META_LINKS = [
-  { href: 'mailto:geovanny@pm.me', label: 'geovanny@pm.me', icon: null, external: false },
+  { href: 'mailto:personal@geovannycordero.com', label: 'personal@geovannycordero.com', icon: null, external: false },
   { href: 'https://linkedin.com/in/geovannycordero', label: 'LinkedIn', icon: 'linkedin', external: true },
   { href: 'https://github.com/geovannycordero', label: 'GitHub', icon: 'github', external: true },
 ];

@@ -17,7 +17,7 @@ function generateRSSFeed() {
       <link>${postUrl}</link>
       <guid isPermaLink="true">${postUrl}</guid>
       <pubDate>${pubDate}</pubDate>
-      <author>geovanny@pm.me (Geovanny Cordero Valverde)</author>
+      <author>personal@geovannycordero.com (Geovanny Cordero Valverde)</author>
       ${post.tags.map(tag => `<category>${tag}</category>`).join('')}
     </item>`;
     })
@@ -33,8 +33,8 @@ function generateRSSFeed() {
     <description>Insights, articles, and updates on software development, technology, and leadership from Geovanny Cordero Valverde, a Full-Stack Software Engineer based in Costa Rica.</description>
     <link>${SITE_URL}</link>
     <language>en-us</language>
-    <managingEditor>geovanny@pm.me (Geovanny Cordero Valverde)</managingEditor>
-    <webMaster>geovanny@pm.me (Geovanny Cordero Valverde)</webMaster>
+    <managingEditor>personal@geovannycordero.com (Geovanny Cordero Valverde)</managingEditor>
+    <webMaster>personal@geovannycordero.com (Geovanny Cordero Valverde)</webMaster>
     <lastBuildDate>${latestPostDate}</lastBuildDate>
     <pubDate>${latestPostDate}</pubDate>
     <ttl>60</ttl>

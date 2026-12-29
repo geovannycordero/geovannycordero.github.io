@@ -43,8 +43,8 @@ describe('renderHero', () => {
 
   it('exposes email, LinkedIn, and GitHub in the meta row with correct attributes', () => {
     const body = mount();
-    const email = getByRole(body, 'link', { name: /geovanny@pm\.me/i });
-    expect(email.getAttribute('href')).toBe('mailto:geovanny@pm.me');
+    const email = getByRole(body, 'link', { name: /personal@geovannycordero\.com/i });
+    expect(email.getAttribute('href')).toBe('mailto:personal@geovannycordero.com');
 
     const linkedin = getByRole(body, 'link', { name: /linkedin/i });
     expect(linkedin.getAttribute('href')).toBe('https://linkedin.com/in/geovannycordero');
