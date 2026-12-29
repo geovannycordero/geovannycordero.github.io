@@ -5,6 +5,8 @@ const TECH_CHIP_CLASSES =
   'rounded-sm border border-line px-2 py-1 font-mono text-xs text-accent-brand dark:border-line/30';
 
 function renderProjectCard(project, index) {
+  // The first desktop row is above the fold; lazy-loading it delays LCP.
+  const loading = index >= 3 ? 'loading="lazy"' : index === 0 ? 'fetchpriority="high"' : '';
   const featuredBadge = project.featured
     ? '<div class="absolute top-3 right-3"><span class="inline-flex items-center rounded-sm bg-accent-brand text-paper text-xs px-2 py-0.5">Featured</span></div>'
     : '';
@@ -21,7 +23,7 @@ function renderProjectCard(project, index) {
   return html`
     <div id="${project.id}" class="stagger-fade-in-slow scroll-mt-24 border border-line bg-surface transition-all duration-300 hover:border-accent-brand dark:border-line/20" style="--stagger-index: ${index}">
       <div class="relative overflow-hidden">
-        <img src="${project.image}" alt="${escapeHtml(project.title)}" width="400" height="300" loading="lazy" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+        <img src="${project.image}" alt="${escapeHtml(project.imageAlt)}" width="800" height="${project.imageHeight}" ${loading} class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
         <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
         ${featuredBadge}
       </div>

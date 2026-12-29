@@ -14,6 +14,7 @@ const CONTENT_TYPES = {
   '.json': 'application/json',
   '.xml': 'application/xml',
   '.png': 'image/png',
+  '.webp': 'image/webp',
   '.ico': 'image/x-icon',
   '.svg': 'image/svg+xml',
   '.webmanifest': 'application/manifest+json',

@@ -6,7 +6,9 @@ const project = {
   title: 'Test Project',
   description: 'A project used only in tests.',
   longDescription: 'Longer description.',
-  image: '/images/projects/test.png',
+  image: '/images/projects/test.webp',
+  imageHeight: 500,
+  imageAlt: 'Test project home page',
   technologies: ['Next.js', 'TypeScript'],
   projectUrl: 'https://example.com',
   githubUrl: 'https://github.com/example/test',
@@ -37,6 +39,22 @@ describe('renderProjectCard', () => {
 
     const live = getByRole(body, 'link', { name: /live site/i });
     expect(live.getAttribute('href')).toBe(project.projectUrl);
+  });
+
+  it('describes the screenshot and declares its real dimensions', () => {
+    const img = mount().querySelector('img');
+    expect(img.getAttribute('alt')).toBe('Test project home page');
+    expect(img.getAttribute('width')).toBe('800');
+    expect(img.getAttribute('height')).toBe('500');
+  });
+
+  it('lazy-loads images only below the first row', () => {
+    const loading = index => {
+      document.body.innerHTML = renderProjectCard(project, index);
+      return document.querySelector('img').getAttribute('loading');
+    };
+    expect(loading(2)).toBeNull();
+    expect(loading(3)).toBe('lazy');
   });
 
   it('renders the title as a real heading', () => {
