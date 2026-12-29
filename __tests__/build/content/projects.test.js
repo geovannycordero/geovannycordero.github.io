@@ -1,3 +1,5 @@
+const fs = require('fs');
+const path = require('path');
 const { getAllProjects, getCaseStudies, getSideProjects } = require('../../../build/content/projects');
 
 describe('getAllProjects', () => {
@@ -19,6 +21,14 @@ describe('getAllProjects', () => {
       expect(p.id).toBeTruthy();
       expect(p.title).toBeTruthy();
       expect(Array.isArray(p.technologies)).toBe(true);
+    });
+  });
+
+  it('each project image exists and has alt text and a height', () => {
+    getAllProjects().forEach(p => {
+      expect(fs.existsSync(path.join(process.cwd(), 'public', p.image))).toBe(true);
+      expect(p.imageAlt).toBeTruthy();
+      expect(p.imageHeight).toBeGreaterThan(0);
     });
   });
 });
