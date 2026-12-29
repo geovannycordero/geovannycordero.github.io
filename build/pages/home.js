@@ -13,6 +13,7 @@ const WEBSITE_LD_JSON = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: SITE_NAME,
+  alternateName: 'Geovanny Cordero Valverde',
   url: SITE_URL,
 });
 

@@ -1,6 +1,7 @@
 ---
 title: '7 Best Games of All Time — By Platform'
 date: '2026-05-28'
+updated: '2026-12-09'
 excerpt: 'A curated ranking of the 7 best games ever made for 11 classic platforms — from NES to PS2, Pico-8, and Sega Mega Drive. 77 legendary titles ranked by critic and community consensus.'
 readTime: '10 min read'
 tags:

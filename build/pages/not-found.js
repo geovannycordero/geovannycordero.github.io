@@ -26,6 +26,7 @@ function renderNotFoundPage() {
     title: 'Page not found - Geovanny Cordero Valverde',
     description: 'The page you are looking for does not exist.',
     canonical: `${SITE_URL}/404.html`,
+    robots: 'noindex',
     bodyHtml,
   });
 }

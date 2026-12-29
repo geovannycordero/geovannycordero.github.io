@@ -11,8 +11,8 @@ const post = {
   readTime: '3 min read',
 };
 
-function parse() {
-  return new DOMParser().parseFromString(renderBlogPostPage(post), 'text/html');
+function parse(overrides) {
+  return new DOMParser().parseFromString(renderBlogPostPage({ ...post, ...overrides }), 'text/html');
 }
 
 function getJsonLd(doc, type) {
@@ -49,7 +49,27 @@ describe('renderBlogPostPage', () => {
     const posting = getJsonLd(doc, 'BlogPosting');
     expect(posting.headline).toBe('Test Post');
     expect(posting.url).toBe('https://geovannycordero.com/blog/test-post/');
-    expect(posting.author).toEqual({ '@type': 'Person', name: 'Geovanny Cordero Valverde' });
+    expect(posting.author).toEqual({
+      '@type': 'Person',
+      '@id': 'https://geovannycordero.com/#person',
+      name: 'Geovanny Cordero Valverde',
+      url: 'https://geovannycordero.com/',
+    });
+  });
+
+  it('falls back to the publish date when the post was never updated', () => {
+    const doc = parse();
+    const posting = getJsonLd(doc, 'BlogPosting');
+    expect(posting.dateModified).toBe(posting.datePublished);
+    expect(doc.body.textContent).not.toContain('Updated on');
+  });
+
+  it('shows and publishes the updated date when set', () => {
+    const doc = parse({ updated: '2026-02-03' });
+    const posting = getJsonLd(doc, 'BlogPosting');
+    expect(posting.datePublished).toBe('2026-01-01T00:00:00.000Z');
+    expect(posting.dateModified).toBe('2026-02-03T00:00:00.000Z');
+    expect(doc.body.textContent).toContain('Updated on February 3, 2026');
   });
 
   it('includes BreadcrumbList JSON-LD ending on the post itself at position 3', () => {

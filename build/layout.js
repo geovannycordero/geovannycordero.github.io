@@ -3,7 +3,8 @@ const { THEME_INIT_SCRIPT } = require('./theme-script');
 const { renderNav } = require('./partials/nav');
 
 const SITE_URL = 'https://geovannycordero.com';
-const SITE_NAME = 'Geovanny Cordero Portfolio';
+const SITE_NAME = 'Geovanny Cordero';
+const PERSON_ID = `${SITE_URL}/#person`;
 const DEFAULT_TITLE = 'Geovanny Cordero Valverde - Full-Stack Software Engineer';
 const DEFAULT_DESCRIPTION =
   'Passionate Full-Stack Software Engineer with 5+ years of experience, specializing in Golang, Ruby on Rails, and JavaScript technologies. Based in San José, Costa Rica.';
@@ -11,18 +12,23 @@ const DEFAULT_DESCRIPTION =
 const PERSON_LD_JSON = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'Person',
+  '@id': PERSON_ID,
   name: 'Geovanny Cordero Valverde',
   jobTitle: 'Full-Stack Software Engineer',
   description: DEFAULT_DESCRIPTION,
   url: SITE_URL,
   email: 'geovanny@pm.me',
-  telephone: '+506 8852 7576',
   address: {
     '@type': 'PostalAddress',
     addressLocality: 'San José',
-    addressCountry: 'Costa Rica',
+    addressCountry: 'CR',
   },
-  sameAs: ['https://linkedin.com/in/geovannycordero'],
+  sameAs: [
+    'https://linkedin.com/in/geovannycordero',
+    'https://github.com/geovannycordero',
+    'https://www.upwork.com/freelancers/~013cc6068c4bfca093',
+    'https://medium.com/@geovanny_cordero',
+  ],
   knowsAbout: [
     'Golang',
     'Ruby on Rails',
@@ -38,12 +44,13 @@ const PERSON_LD_JSON = JSON.stringify({
 // (favicons, RSS alternate, theme-color, site-wide Person JSON-LD, the
 // pre-paint theme script) plus the skip-link + nav/footer chrome. Each
 // page supplies its own <title>/description/OG/Twitter/canonical and
-// page-specific JSON-LD (WebSite, BlogPosting, ItemList, ...) plus its
+// page-specific JSON-LD (WebSite, BlogPosting, ...) plus its
 // body content.
 function renderPage({
   title = DEFAULT_TITLE,
   description = DEFAULT_DESCRIPTION,
   canonical = `${SITE_URL}/`,
+  robots = 'index, follow',
   ogType = 'website',
   ogImage,
   extraLdJson = [],
@@ -79,7 +86,7 @@ function renderPage({
 <title>${escapeHtml(title)}</title>
 <meta name="description" content="${escapeHtml(description)}">
 <link rel="canonical" href="${canonical}">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="${robots}">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/icons/favicon-16x16.png" sizes="16x16" type="image/png">
 <link rel="icon" href="/icons/favicon-32x32.png" sizes="32x32" type="image/png">
@@ -111,4 +118,4 @@ ${bodyHtml}
 </html>`;
 }
 
-module.exports = { renderPage, SITE_URL, SITE_NAME, DEFAULT_DESCRIPTION };
+module.exports = { renderPage, SITE_URL, SITE_NAME, PERSON_ID, DEFAULT_DESCRIPTION };

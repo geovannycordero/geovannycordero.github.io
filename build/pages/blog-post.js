@@ -1,24 +1,38 @@
 const { html, escapeHtml } = require('../render');
 const { icon } = require('../icons');
-const { renderPage, SITE_URL, SITE_NAME } = require('../layout');
+const { renderPage, SITE_URL, PERSON_ID } = require('../layout');
 const { renderFooter } = require('../partials/footer');
 const { renderBackToTop } = require('../partials/back-to-top');
 
+function formatDate(date) {
+  return new Date(date).toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+    timeZone: 'UTC',
+  });
+}
+
 function ldJson(post, postUrl) {
-  const publishedTime = new Date(post.date).toISOString();
+  const person = {
+    '@type': 'Person',
+    '@id': PERSON_ID,
+    name: post.author,
+    url: `${SITE_URL}/`,
+  };
 
   const blogPosting = JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
     headline: post.title,
     description: post.excerpt,
-    datePublished: publishedTime,
-    dateModified: publishedTime,
+    datePublished: new Date(post.date).toISOString(),
+    dateModified: new Date(post.updated || post.date).toISOString(),
     url: postUrl,
     image: `${postUrl}opengraph-image.png`,
     keywords: post.tags.join(', '),
-    author: { '@type': 'Person', name: post.author },
-    publisher: { '@type': 'Person', name: SITE_NAME },
+    author: person,
+    publisher: person,
   });
 
   const breadcrumbs = JSON.stringify({
@@ -36,12 +50,7 @@ function ldJson(post, postUrl) {
 
 function renderBlogPostPage(post) {
   const postUrl = `${SITE_URL}/blog/${post.slug}/`;
-  const dateFormatted = new Date(post.date).toLocaleDateString('en-US', {
-    year: 'numeric',
-    month: 'long',
-    day: 'numeric',
-    timeZone: 'UTC',
-  });
+  const updatedHtml = post.updated ? ` &middot; Updated on ${formatDate(post.updated)}` : '';
 
   const bodyHtml = html`
     <main id="main" class="pt-20">
@@ -59,7 +68,7 @@ function renderBlogPostPage(post) {
 
               <div class="flex flex-wrap items-center gap-6 text-sm text-ink-muted mb-6">
                 <div class="flex items-center gap-2">${icon('user', 'h-4 w-4')}<span>${escapeHtml(post.author)}</span></div>
-                <div class="flex items-center gap-2">${icon('calendar', 'h-4 w-4')}<span>${dateFormatted}</span></div>
+                <div class="flex items-center gap-2">${icon('calendar', 'h-4 w-4')}<span>${formatDate(post.date)}${updatedHtml}</span></div>
                 <div class="flex items-center gap-2">${icon('clock', 'h-4 w-4')}<span>${escapeHtml(post.readTime)}</span></div>
               </div>
 
