@@ -11,17 +11,6 @@ function renderProjectsPage() {
   const workCount = projects.filter(p => p.category === 'Work').length;
   const personalCount = projects.filter(p => p.category === 'Personal').length;
 
-  const itemListLdJson = JSON.stringify({
-    '@context': 'https://schema.org',
-    '@type': 'ItemList',
-    itemListElement: projects.map((project, index) => ({
-      '@type': 'ListItem',
-      position: index + 1,
-      url: project.projectUrl,
-      name: project.title,
-    })),
-  });
-
   const projectsHtml = projects.length
     ? html`<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">${projects.map((p, i) => renderProjectCard(p, i)).join('')}</div>`
     : html`
@@ -83,7 +72,6 @@ function renderProjectsPage() {
     canonical: `${SITE_URL}/projects/`,
     ogType: 'website',
     ogImage: '/projects/opengraph-image.png',
-    extraLdJson: [itemListLdJson],
     bodyHtml,
   });
 }

@@ -66,6 +66,7 @@ Icon and theme-state swaps (sun/moon, menu/X, nav open/scrolled classes) are don
 ---
 title: 'Post Title'
 date: '2024-04-01'
+updated: '2024-05-01' # optional; only for real content edits
 excerpt: 'Short description'
 readTime: '5 min read'
 tags: ['Tag1', 'Tag2']

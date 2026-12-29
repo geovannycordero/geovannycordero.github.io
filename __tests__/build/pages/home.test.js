@@ -65,10 +65,17 @@ describe('renderHomePage', () => {
     expect(person.sameAs.length).toBeGreaterThan(0);
   });
 
+  it('does not publish a phone number', () => {
+    const html = renderHomePage();
+    expect(html).not.toContain('telephone');
+    expect(html).not.toContain('+506');
+  });
+
   it('declares the WebSite JSON-LD site name and root url', () => {
     const doc = parse();
     const site = getJsonLd(doc, 'WebSite');
-    expect(site.name).toBe('Geovanny Cordero Portfolio');
+    expect(site.name).toBe('Geovanny Cordero');
+    expect(site.alternateName).toBe('Geovanny Cordero Valverde');
     expect(site.url).toBe('https://geovannycordero.com');
   });
 });

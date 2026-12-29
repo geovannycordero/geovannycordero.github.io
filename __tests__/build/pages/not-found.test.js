@@ -11,6 +11,11 @@ describe('renderNotFoundPage', () => {
     expect(doc.title).toContain('Page not found');
   });
 
+  it('is excluded from search indexes', () => {
+    const robots = parse().querySelector('meta[name="robots"]');
+    expect(robots.getAttribute('content')).toBe('noindex');
+  });
+
   it('offers a way back into the site', () => {
     const hrefs = [...parse().querySelectorAll('main a')].map(a => a.getAttribute('href'));
     expect(hrefs).toContain('/');

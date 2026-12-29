@@ -8,41 +8,34 @@ function getSitemapEntries() {
   // <link rel="canonical">, or crawlers get redirecting <loc>s.
   const blogPosts = posts.map(post => ({
     url: `${SITE_URL}/blog/${post.slug}/`,
-    lastModified: new Date(post.date),
-    changeFrequency: 'monthly',
-    priority: 0.7,
+    lastModified: new Date(post.updated || post.date),
   }));
 
+  // Google only trusts <lastmod> when it is accurate, so pages with no real
+  // content date omit it rather than reporting the build time.
   return [
-    { url: `${SITE_URL}/`, lastModified: new Date(), changeFrequency: 'monthly', priority: 1 },
+    { url: `${SITE_URL}/` },
     {
       url: `${SITE_URL}/blog/`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
+      lastModified: new Date(Math.max(...blogPosts.map(p => p.lastModified))),
     },
-    {
-      url: `${SITE_URL}/projects/`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
+    { url: `${SITE_URL}/projects/` },
     ...blogPosts,
   ];
 }
 
 function generateSitemapXml() {
-  const entries = getSitemapEntries();
-  const urlTags = entries
-    .map(
-      e => `
+  const urlTags = getSitemapEntries()
+    .map(({ url, lastModified }) => {
+      const lastmod = lastModified
+        ? `
+    <lastmod>${lastModified.toISOString()}</lastmod>`
+        : '';
+      return `
   <url>
-    <loc>${e.url}</loc>
-    <lastmod>${e.lastModified.toISOString()}</lastmod>
-    <changefreq>${e.changeFrequency}</changefreq>
-    <priority>${e.priority}</priority>
-  </url>`
-    )
+    <loc>${url}</loc>${lastmod}
+  </url>`;
+    })
     .join('');
 
   return `<?xml version="1.0" encoding="UTF-8"?>
